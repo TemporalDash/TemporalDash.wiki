@@ -1,6 +1,6 @@
 ```mermaid
 graph
-    Card(Card: weapon/skills)
+    Card[Card: weapon/skills]
     CardManager
     Character
     HealthSystem
