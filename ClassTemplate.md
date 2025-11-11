@@ -19,6 +19,12 @@ Short summary of role and where used.
 ## Dependencies
 - Uses: `UCardComponent`, `UDashComponent`
 - Used by: `AGameModeAlpha`
+```mermaid
+graph DEP
+    A(APlayerCharacter) --> U1(UCardComponent)
+    A --> U2(UDashComponent)
+    B1(AGameModeAlpha) --> A
+```
 
 ## Notes
 - TODOs, known issues, testing notes.
