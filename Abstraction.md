@@ -37,6 +37,7 @@ graph
     1. Dash
     2. Glide on the wall
     3. Grappling Hook
+    4. Extra jump in the air
 
 ## Projectile
 - Speed
