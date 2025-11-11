@@ -13,3 +13,8 @@ graph
     Card --> Projectile
     Card --> Skills
 ```
+## Card
+- Type: Skill (time frozen) or Projectile (weapon)
+- Func: Exec the functionality of the card
+## CardManager
+- *Card*
