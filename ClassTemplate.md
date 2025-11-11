@@ -20,10 +20,10 @@ Short summary of role and where used.
 - Uses: `UCardComponent`, `UDashComponent`
 - Used by: `AGameModeAlpha`
 ```mermaid
-graph DEP
-    A(APlayerCharacter) --> U1(UCardComponent)
-    A --> U2(UDashComponent)
-    B1(AGameModeAlpha) --> A
+graph
+    U1(UCardComponent) --> A(APlayerCharacter)
+    U2(UDashComponent) --> A
+    A --> B1(AGameModeAlpha)
 ```
 
 ## Notes
