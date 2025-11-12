@@ -18,7 +18,7 @@ Mark the done item ~~like this~~. **Bold** items are REQUIRED for alpha submissi
 | **14** | **Implement the base AI for PVE enemies (patrol, shoot at player)** | 1, 2               |             |
 | 15     | Implement enemy projectile logic                             | 14                 |             |
 | **16** | **Create and integrate environmental textures and assets**   | 3                  | ranan5      |
-| **17** | **Strategically place Card pickups and enemy spawns throughout the level** | 4, 14              |             |
+| **17** | **Strategically place Card pickups and enemy spawns throughout the level** | 4, 14              | ranan5      |
 | **18** | **Implement the end-of-level trigger/goal**                  | 3                  |             |
 | **19** | **Implement features from other members into the game level** | 2–15               |             |
 | 20     | Model and texture the weapons associated with each Card      | 4                  |             |
