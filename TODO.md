@@ -15,7 +15,7 @@ Mark the done item ~~like this~~. **Bold** items are REQUIRED for alpha submissi
 | **11** | **Implement backend for the Card System (pickup, equip)**    | 1                  |   yc77        |
 | **12** | **Script the primary fire (shooting) for each card-weapon**  | 11                 |    yc77        |
 | **13** | **Implement secondary "discard" ability logic (e.g., discard to dash/jump)** | 11, 8              |   yafux2          |
-| **14** | **Implement the base AI for PVE enemies (patrol, shoot at player)** | 1, 2               |             |
+| **14** | **Implement the base AI for PVE enemies (patrol, shoot at player)** | 1, 2               |  yl187    |
 | 15     | Implement enemy projectile logic                             | 14                 |             |
 | **16** | **Create and integrate environmental textures and assets**   | 3                  | ranan5      |
 | **17** | **Strategically place Card pickups and enemy spawns throughout the level** | 4, 14              | ranan5      |
