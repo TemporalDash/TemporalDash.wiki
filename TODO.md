@@ -20,7 +20,7 @@ Mark the done item ~~like this~~. **Bold** items are REQUIRED for alpha submissi
 | **16** | **Create and integrate environmental textures and assets**   | 3                  | ranan5      |
 | **17** | **Strategically place Card pickups and enemy spawns throughout the level** | 4, 14              | ranan5      |
 | **18** | **Implement the end-of-level trigger/goal**                  | 3                  |             |
-| **19** | **Implement features from other members into the game level** | 2–15               |             |
+| **19** | **Implement features from other members into the game level** | 2–15               | ranan5      |
 | 20     | Model and texture the weapons associated with each Card      | 4                  |             |
 | 21     | Create the "destructible environment items"                  | None               |             |
 | 22     | Implement the logic for specific weapons destroying specific items | 20, 21             |             |
