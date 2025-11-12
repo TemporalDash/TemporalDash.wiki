@@ -4,7 +4,7 @@ Mark the done item ~~like this~~. **Bold** items are REQUIRED for alpha submissi
 | ------ | ------------------------------------------------------------ | ------------------ | ----------- |
 | 1      | ~~**Set up the GitHub repository**~~                         | None               | yl187       |
 | 2      | ~~**Create first-person character controller (movement, looking)**~~ | None               | UE template |
-| 3      | Create sci-fi map layout, focusing on flow for mobility      | None               |             |
+| 3      | Create sci-fi map layout, focusing on flow for mobility      | None               | ranan5      |
 | **4**  | **Model and texture the 3D "Card" pickups**                  | None               |   yc77     |
 | 5      | Create the Main Menu system                                  | None               |             |
 | **6**  | **Implement base jump and "extra jump in air" ability**      | 2                  |             |
