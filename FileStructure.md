@@ -1,6 +1,6 @@
 - Contents
     - Characters
         - Cardmanager
-            -Blueprints
-            -Data
+            - Blueprints
+            - Data
     - ...
