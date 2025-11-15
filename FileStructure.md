@@ -1,4 +1,6 @@
 - Contents
     - Characters
-        - level 2 folders...
+        - Cardmanager
+            -Blueprints
+            -Data
     - ...
