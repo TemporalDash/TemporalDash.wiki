@@ -7,9 +7,9 @@ Mark the done item ~~like this~~. **Bold** items are REQUIRED for alpha submissi
 | 3      | Create sci-fi map layout, focusing on flow for mobility      | None               | ranan5      |
 | **4**  | **Model and texture the 3D "Card" pickups**                  | None               |   yc77     |
 | 5      | Create the Main Menu system                                  | None               |             |
-| **6**  | **Implement base jump and "extra jump in air" ability**      | 2                  |    yafux2         |
+| **6**  | ~~**Implement base jump and "extra jump in air" ability**~~      | 2                  |    yafux2         |
 | **7**  | **Implement wall-running mechanic**                          | 2, 6               |             |
-| **8**  | **Implement dash ability with a cooldown**                   | 2                  |    yafux2         |
+| **8**  | ~~**Implement dash ability with a cooldown**~~                  | 2                  |    yafux2         |
 | 9      | Implement grappling hook mechanic                            | 2                  |             |
 | 10     | Implement projectile defense mechanic                        | 2                  |             |
 | **11** | **Implement backend for the Card System (pickup, equip)**    | 1                  |   yc77        |
