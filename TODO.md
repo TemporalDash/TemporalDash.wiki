@@ -10,8 +10,8 @@ Mark the done item ~~like this~~. **Bold** items are REQUIRED for alpha submissi
 | **6**  | ~~**Implement base jump and "extra jump in air" ability**~~      | 2                  |    yafux2         |
 | **7**  | **Implement wall-running mechanic**                          | 2, 6               |             |
 | **8**  | ~~**Implement dash ability with a cooldown**~~                  | 2                  |    yafux2         |
-| 9      | Implement grappling hook mechanic                            | 2                  |             |
-| 10     | Implement projectile defense mechanic                        | 2                  |             |
+| 9      | Implement grappling hook mechanic                            | 2                  |   keruiz3   |
+| 10     | Implement projectile defense mechanic                        | 2                  |   keruiz3   |
 | **11** | **Implement backend for the Card System (pickup, equip)**    | 1                  |   yc77        |
 | **12** | **Script the primary fire (shooting) for each card-weapon**  | 11                 |    yc77        |
 | **13** | **Implement secondary "discard" ability logic (e.g., discard to dash/jump)** | 11, 8              |   yafux2          |
