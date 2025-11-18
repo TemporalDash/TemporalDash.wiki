@@ -3,4 +3,7 @@
         - Cardmanager
             - Blueprints
             - Data
+    - FirstPerson
+        - BluePrints
+            - BP_FirstPersonCharacter: Basic Character with skills. :ACharacter
     - ...
