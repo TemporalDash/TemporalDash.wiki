@@ -5,5 +5,9 @@
             - Data
     - FirstPerson
         - BluePrints
-            - BP_FirstPersonCharacter: Basic Character with skills. :ACharacter
+            - BP_FirstPersonCharacter: Basic Character with skills. :TempralDashCharacter(C++)
+    - Variant_Shooter
+        - BluePrints
+            - BP_ShooterCharacter: Character will shooting. :ShootCharacter(C++)
+
     - ...
